@@ -2,4 +2,10 @@
 
 Current entries:
 
-L
+Persons
+
+Powers
+
+Worlds
+
+Everything not falling under the categories listed above
