@@ -1,0 +1,4 @@
+At LEAST eight forces, [four of which are known as gravity, electromagnetism, strong force and weak force](https://en.wikipedia.org/wiki/Fundamental_interaction), are holding the universe together. The fifth and sixth are known as magic and soul force, while the seventh and eight are the chaos force and pure force.
+
+The magic force is the force in which all magic resides, be it light magic, dark magic, or anything inbetween with the exception of what is known as soul magic. It is one of the eight forces.
+The task of the magic force is to carry the reality-chaning power of what is known as magic.
